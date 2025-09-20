@@ -1,11 +1,14 @@
 {
-	"package": "io.bluebeaker.examplemod.mixin",
+	"package": "io.bluebeaker.containeroverflowfix.mixin",
 	"required": false,
 	"refmap": "${mixin_refmap}",
 	"target": "@env(DEFAULT)",
 	"minVersion": "0.8.5",
 	"compatibilityLevel": "JAVA_8",
-	"mixins": [],
+	"mixins": [
+		"MixinEntityPlayerMP"
+	],
 	"server": [],
-	"client": []
+	"client": [
+		"MixinNetHandlerPlayClient"]
 }
